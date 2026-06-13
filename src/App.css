@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background:
+    radial-gradient(circle at top,
+    #1c1c1c 0%,
+    #0a0a0a 40%,
+    #000000 100%);
+    
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+}
+  
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.logo,
+.logo:visited,
+.logo:hover,
+.logo:active {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.hero {
+  text-align: center;
+  padding: 140px 20px;
+}
+
+.tagline {
+  color: silver;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  line-height: 1;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.description {
+  color: #888;
+  max-width: 600px;
+  margin: 30px auto;
+  font-size: 1.1rem;
+}
+
+.shop-btn {
+  background: white;
+  color: black;
+  border: none;
+  padding: 15px 40px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50px;
+}
+
+.shop-btn:hover {
+  opacity: 0.9;
+}
+
+.featured {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 80px;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #222;
+  padding: 40px;
+  border-radius: 20px;
+
+   transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  border-color: white;
+  box-shadow: 0 15px 40px rgba(255,255,255,0.1);
+}
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #888;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .featured {
+    grid-template-columns: 1fr;
+    padding: 30px;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+}
+
+.manifesto {
+  max-width: 800px;
+  margin: 120px auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+.manifesto h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  letter-spacing: 4px;
+}
+
+.manifesto p {
+  font-size: 1.5rem;
+  color: #d0d0d0;
+  margin: 24px 0;
+  line-height: 1.8;
+}
+
+.who-is-unfair {
+  max-width: 900px;
+  margin: 120px auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+.who-is-unfair h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+.who-is-unfair p {
+  font-size: 1.3rem;
+  margin: 18px 0;
+  color: #bdbdbd;
+}.final-cta {
+  text-align: center;
+  padding: 150px 30px;
+}
+
+.final-cta h2 {
+  font-size: 4rem;
+  margin-bottom: 30px;
+}
+
+.final-cta p {
+  font-size: 1.4rem;
+  color: #d0d0d0;
+  margin: 10px 0;
+}
+
+.final-cta button {
+  margin-top: 40px;
+  padding: 16px 40px;
+  border-radius: 999px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.final-cta button:hover {
+  transform: translateY(-3px);
+}.code {
+  max-width: 900px;
+  margin: 120px auto;
+  padding: 0 30px;
+  text-align: center;
+}
+
+.code h2 {
+  font-size: 5rem;
+  margin-bottom: 50px;
+  letter-spacing: 4px;
+}
+
+
+.code p {
+  font-size: 2.2rem;
+  margin: 30px 0;
+  color: #ffffff;
+}
+
+.footer {
+  text-align: center;
+  padding: 80px 30px;
+  color: #666;
+  border-top: 1px solid #222;
+  margin-top: 120px;
+}
+.footer p {
+  margin: 12px 0;
+  color: #888;
+}
+
+.footer p:first-child {
+  color: white;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.principles {
+  max-width: 1200px;
+  margin: 120px auto;
+  text-align: center;
+  padding: 0 30px;
+}
+
+.principles h2 {
+  font-size: 4rem;
+  margin-bottom: 60px;
+  letter-spacing: 4px;
+}
+
+.principles p {
+  font-size: 1.2rem;
+  color: #d0d0d0;
+}
+@media (max-width: 768px) {
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .featured {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .navbar {
+    padding: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .manifesto h2,
+  .who-is-unfair h2,
+  .code h2 {
+    font-size: 2.5rem;
+  }
+
+}
